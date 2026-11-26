@@ -1,0 +1,7 @@
+{
+    "hidden_size": 16,
+    "lstm_layers": 1,
+    "dropout": 0.11183321544234714,
+    "learning_rate": 0.007387949622995673,
+    "batch_size": 128
+}
